@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.phoenixlcx.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CameraMixin", "TurnMixin", "ZoomMixin", "PostEffectInvoker", "FireMixin", "HeldItemMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

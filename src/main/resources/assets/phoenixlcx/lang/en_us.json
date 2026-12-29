@@ -1,0 +1,17 @@
+{
+  "phoenixlcx.pvp": "PvP HUD",
+  "key.category.phoenixlcx.main": "Phoenix LCX",
+  "key.phoenixlcx.menu": "Phoenix Dashboard",
+  "key.phoenixlcx.accept": "Accept Suggestion",
+  "phoenixlcx.suggest": "Low FPS. Press Y to switch to %s.",
+  "phoenixlcx.restore": "Restore Previous Settings",
+  "phoenixlcx.optimizer": "Auto Optimizer",
+  "phoenixlcx.hud": "HUD",
+  "phoenixlcx.recommended": "Recommended: %s",
+  "key.phoenixlcx.menu2": "Control Center (2)",
+  "key.phoenixlcx.quick": "Quick Settings",
+  "key.phoenixlcx.hud": "HUD Editor",
+  "key.phoenixlcx.freelook": "Free Look",
+  "key.phoenixlcx.zoom": "Zoom",
+  "key.category.phoenixlcx.extra": "Phoenix LCX Extra"
+}

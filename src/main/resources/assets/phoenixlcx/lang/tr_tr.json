@@ -1,0 +1,17 @@
+{
+  "phoenixlcx.pvp": "PvP HUD",
+  "key.category.phoenixlcx.main": "Phoenix LCX",
+  "key.phoenixlcx.menu": "Phoenix Paneli",
+  "key.phoenixlcx.accept": "Öneriyi Kabul Et",
+  "phoenixlcx.suggest": "FPS düşük. %s profiline geçmek için Y tuşuna bas.",
+  "phoenixlcx.restore": "Eski Ayarlara Dön",
+  "phoenixlcx.optimizer": "Auto Optimizer",
+  "phoenixlcx.hud": "HUD",
+  "phoenixlcx.recommended": "Önerilen: %s",
+  "key.phoenixlcx.menu2": "Control Center (2)",
+  "key.phoenixlcx.quick": "Quick Settings",
+  "key.phoenixlcx.hud": "HUD Editor",
+  "key.phoenixlcx.freelook": "Free Look",
+  "key.phoenixlcx.zoom": "Zoom",
+  "key.category.phoenixlcx.extra": "Phoenix LCX Extra"
+}
